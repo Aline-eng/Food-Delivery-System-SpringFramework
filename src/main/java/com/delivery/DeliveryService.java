@@ -1,4 +1,5 @@
 package com.delivery;
 
-public class DeliveryService {
+public interface DeliveryService {
+    void deliver(String customerName);
 }
